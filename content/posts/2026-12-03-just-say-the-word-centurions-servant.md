@@ -28,8 +28,8 @@ description: "قال يسوع: «اذهب، وكما آمنت ليكن لك». �
 
 تابع القراءة:
 
+- [خادم قائد المئة: قل كلمة فقط — Matthew 8:5-13](https://jonathanmccallum-ar.pages.dev/2026/11/24/the-centurions-servant/)
 - [المرأة الكنعانية: حتى الكلاب تأكل من الفتات](https://jonathanmccallum-ar.pages.dev/2026/11/24/the-canaanite-woman/)
 - [الملك الخادم: غسل أرجلهم](https://jonathanmccallum-ar.pages.dev/2026/11/24/the-servant-king/)
 - [العبد الذي لم يغفر: غُفر له الكثير وغفر القليل](https://jonathanmccallum-ar.pages.dev/2026/11/24/the-unforgiving-servant/)
 - [المفلوج من السقف: أنزلوه من فوق](https://jonathanmccallum-ar.pages.dev/2026/11/24/the-paralysed-man-through-the-roof/)
-- [الأبرص الذي شُفي: أريد، فاطهر](https://jonathanmccallum-ar.pages.dev/2026/11/24/the-leper-healed/)
